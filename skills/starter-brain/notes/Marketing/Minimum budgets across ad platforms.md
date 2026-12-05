@@ -3,7 +3,7 @@ id: minimum-budgets-across-ad-platforms
 type: concept
 status: active
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-11-13
 summary: "Side-by-side table of the minimum and recommended budgets each platform states in its own pages, with what was not stated; dated 22 October 2026."
 sources:
   - url: "https://ads.tiktok.com/help/article/budget-and-bidding-faq?lang=en"
@@ -27,7 +27,7 @@ sources:
 confidence: medium
 superseded_by:
 tags: [meta-ads, google-ads, other-paid, paid-platforms, budgets]
-fingerprint: b6ca7ec2f7d6
+fingerprint: 11f8868bb401
 trust: high
 author: Platform help pages
 year: 2026
@@ -54,11 +54,13 @@ Each figure is first-party from the linked notes (high for the number, with curr
 
 ## Related
 Meta ads costs and pricing factors · TikTok Ads minimum budgets and bidding · LinkedIn Ads budgets and bidding · Snapchat Ads · Google Demand Gen · Pinterest Performance Plus · [[Playbook - Small-budget testing plan (under 20 euros a day)]] · 🗺️ Other Paid Channels
+Playbook - Budget calculator from target cost per lead
+Playbook - Which ad platform for which business · [[Playbook - Free tiers that are enough to start]]
 
 ## Sources
-- [Budget and Bidding FAQs (TikTok Business Help, updated Aug 2026)](https://ads.tiktok.com/help/article/budget-and-bidding-faq?lang=en) · 2026-10-22
-- [Making the Most of Your Budget (LinkedIn)](https://business.linkedin.com/advertise/ads/best-practices/maximize-your-budget) · 2026-10-22
-- [Flexible Snapchat Ads Pricing (Snapchat)](https://forbusiness.snapchat.com/advertising/pricing) · 2026-10-22
-- [Best practices for high performing Demand Gen campaigns (Google Ads Help)](https://support.google.com/google-ads/answer/14693848) · 2026-10-22
-- [Meta ads pricing (Meta for Business)](https://www.facebook.com/business/ads/pricing) · 2026-10-22
-- [Pinterest Performance+ (Pinterest Business Help)](https://help.pinterest.com/en/business/article/pinterest-performance-plus) · 2026-10-22
+1. [Budget and Bidding FAQs (TikTok Business Help, updated Aug 2026)](https://ads.tiktok.com/help/article/budget-and-bidding-faq?lang=en) · 2026-10-22
+2. [Making the Most of Your Budget (LinkedIn)](https://business.linkedin.com/advertise/ads/best-practices/maximize-your-budget) · 2026-10-22
+3. [Flexible Snapchat Ads Pricing (Snapchat)](https://forbusiness.snapchat.com/advertising/pricing) · 2026-10-22
+4. [Best practices for high performing Demand Gen campaigns (Google Ads Help)](https://support.google.com/google-ads/answer/14693848) · 2026-10-22
+5. [Meta ads pricing (Meta for Business)](https://www.facebook.com/business/ads/pricing) · 2026-10-22
+6. [Pinterest Performance+ (Pinterest Business Help)](https://help.pinterest.com/en/business/article/pinterest-performance-plus) · 2026-10-22

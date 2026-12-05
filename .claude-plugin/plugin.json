@@ -1,7 +1,7 @@
 {
   "name": "starter-brain",
-  "version": "1.0.2",
-  "description": "42 sourced, dated notes on sales, marketing, web, brand and design, finance and AI helpers. Claude reads them first and shows where each answer comes from.",
+  "version": "1.1.0",
+  "description": "Your free second brain, ready for your AI: 42 sourced, dated notes on sales, marketing, web, brand and design, finance and AI helpers. Claude reads them before it answers.",
   "author": {
     "name": "Load a Brain"
   },

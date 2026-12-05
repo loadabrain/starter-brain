@@ -3,7 +3,7 @@ id: learning-phase-across-ad-platforms
 type: concept
 status: active
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-11-14
 summary: "What the learning phase is, how many results each platform needs to leave it, what resets it, and what to do when a small account never gets enough conversions."
 sources:
   - url: "https://ppc.land/learning-phase/"
@@ -18,7 +18,7 @@ sources:
 confidence: medium
 superseded_by:
 tags: [meta-ads, paid-platforms, google-ads, other-paid, budgets]
-fingerprint: b1cf8cb24bd9
+fingerprint: dd79c52f2ce8
 trust: medium
 author: Luis Rijo (PPC Land)
 year: 2026
@@ -45,8 +45,10 @@ PPC Land is an established trade publication (medium trust); it is secondary and
 
 ## Related
 Meta budgets and spend pacing · Google Ads bidding strategies · Google Demand Gen · Pinterest Performance Plus · [[Playbook - Small-budget testing plan (under 20 euros a day)]]
+Meta bid strategies - cost cap, bid cap and minimum ROAS
+How the Meta ad auction decides which ad wins · 🗺️ Meta Ads
 
 ## Sources
-- [Explaining learning phase (PPC Land, 23 Sept 2026)](https://ppc.land/learning-phase/) · 2026-10-22
-- [Best practices for high performing Demand Gen campaigns (Google Ads Help)](https://support.google.com/google-ads/answer/14693848) · 2026-10-22
-- [Pinterest Performance+ (Pinterest Business Help)](https://help.pinterest.com/en/business/article/pinterest-performance-plus) · 2026-10-22
+1. [Explaining learning phase (PPC Land, 23 Sept 2026)](https://ppc.land/learning-phase/) · 2026-10-22
+2. [Best practices for high performing Demand Gen campaigns (Google Ads Help)](https://support.google.com/google-ads/answer/14693848) · 2026-10-22
+3. [Pinterest Performance+ (Pinterest Business Help)](https://help.pinterest.com/en/business/article/pinterest-performance-plus) · 2026-10-22

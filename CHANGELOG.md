@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.0 · 2026-12-05
+- New words: your free second brain, ready for your AI. Claude first, then Codex. Notes refreshed from the v1 brains.
+
 ## 1.0.2 · 2026-11-15
 - Matches the site's 'How it works': Obsidian is optional, any AI tool that can open a folder, one ask line, a first-time box by the AI you use, and a GEMINI.md rules file for Gemini CLI. Notes unchanged.
 

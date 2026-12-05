@@ -3,21 +3,32 @@ id: playbook-pre-launch-failure-review
 type: concept
 status: active
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-13
 summary: "A one-hour review before an agent goes live: pick the failure classes it can reach, test each with a concrete attack or mistake, and record the control and the owner."
 sources:
   - url: "https://invariantlabs.ai/blog/mcp-github-vulnerability"
     date: 2025-05-26
+    title: "GitHub MCP exploited: accessing private repositories via MCP"
+    publisher: Invariant Labs
+    kind: primary
   - url: "https://generalanalysis.com/blog/supabase-mcp-blog"
     date: 2025-07-08
+    title: Supabase MCP can leak your entire SQL database
+    publisher: General Analysis
+    kind: primary
   - url: "https://arxiv.org/html/2509.10540v1"
-    date: 2025-09-12
+    date: 2025-09-06
+    title: "EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System"
+    publisher: "arXiv (Reddy, Gujral)"
+    kind: primary
 confidence: medium
 superseded_by:
 tags: [failures, playbook, verify-2-failures]
-fingerprint: bbd9290e4f20
+fingerprint: 1d878f1e200f
 lifecycle: active
-checked: 2026-11-02
+checked: 2026-11-13
+claim_type: method
+region: global
 ---
 # Playbook - Pre-launch failure review
 
@@ -57,9 +68,10 @@ Before the first real user or real data, and after each material change. It comp
 Map: Failure Library.
 
 ## History
+- 2026-11-13: ck-10 L1 check: all three sources re-read (GitHub MCP issue hijack, Supabase MCP support-ticket token leak, EchoLeak CVE-2025-32711 paper); arXiv date corrected 2025-09-12 -> 2025-09-06.
 - 2026-11-02: 2026-11-02 checked: first source (Invariant Labs) and Supabase post confirmed; all 11 incident rows link to existing Failure Library notes and match their classes. arXiv 2509.10540 not reopened in this pass.
 
 ## Sources
-- [https://invariantlabs.ai/blog/mcp-github-vulnerability](https://invariantlabs.ai/blog/mcp-github-vulnerability) · 2025-05-26
-- [https://generalanalysis.com/blog/supabase-mcp-blog](https://generalanalysis.com/blog/supabase-mcp-blog) · 2025-07-08
-- [https://arxiv.org/html/2509.10540v1](https://arxiv.org/html/2509.10540v1) · 2025-09-12
+1. [GitHub MCP exploited: accessing private repositories via MCP](https://invariantlabs.ai/blog/mcp-github-vulnerability) · Invariant Labs · 2025-05-26 · primary
+2. [Supabase MCP can leak your entire SQL database](https://generalanalysis.com/blog/supabase-mcp-blog) · General Analysis · 2025-07-08 · primary
+3. [EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System](https://arxiv.org/html/2509.10540v1) · arXiv (Reddy, Gujral) · 2025-09-06 · primary

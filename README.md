@@ -1,8 +1,8 @@
 # Starter brain
 
-42 short notes on the basics of sales, marketing, websites, brand and design, small-business finance and AI helpers. Your AI reads them before it answers and shows where it got each answer, with the date.
+Ready-made second brains for your AI. This is the free one: 42 short notes on the basics of sales, marketing, websites, brand and design, small-business finance and AI helpers, each one sourced and dated. Your AI reads them before it answers.
 
-Works as a **Claude Code plugin**, as a plain **folder** any AI can read, and in **Obsidian**.
+Works as a **Claude Code plugin** and as a plain **folder** your AI opens. It opens in **Obsidian** too, if you use it.
 
 ## Install as a Claude Code plugin
 ```
@@ -11,13 +11,13 @@ Works as a **Claude Code plugin**, as a plain **folder** any AI can read, and in
 ```
 Then ask, for example: *"Using the starter brain, how should I price a service project? Show the sources."*
 
-## Use as a folder with any AI
+## Use as a folder
 1. Download or clone this repo.
-2. Open an AI tool that can open a folder on your computer (Claude Code, Codex, Gemini CLI, Cursor or GitHub Copilot) in this folder.
+2. Open your AI in this folder: Claude Code, or Codex in the ChatGPT desktop app.
 3. Ask it: `Read START HERE.md, then answer my questions from these notes.`
 4. Optional: open the folder in Obsidian ("Open folder as vault") to read the notes yourself. Your AI doesn't need it.
 
-Built and tested with Claude Code. The same rules are in `CLAUDE.md` (Claude Code), `AGENTS.md` (Codex, Cursor, GitHub Copilot and other tools) and `GEMINI.md` (Gemini CLI). New to using AI on your computer? See `START HERE.md`.
+Built and tested with Claude Code. The same rules are in `CLAUDE.md` (Claude) and `AGENTS.md` (Codex). New to using AI on your computer? See `START HERE.md`.
 
 ## What's inside
 - `skills/starter-brain/notes/`: 42 notes in 6 fields. Each has a summary, dated sources and a `confidence` value.

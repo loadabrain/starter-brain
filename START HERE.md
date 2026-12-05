@@ -1,24 +1,23 @@
 # Starter brain
 
-42 short notes on the basics of 6 fields, each with its sources and dates, and a few rules so your AI reads them before it answers and shows where it got it.
+Your free second brain, ready for your AI: 42 short notes on the basics of 6 fields, each one sourced and dated, and a few rules so your AI reads them before it answers.
 
 ## Use it
 - **As a Claude plugin:** see README.md (two commands).
-- **As a folder:** open an AI tool that can open a folder on your computer (Claude Code, Codex, Gemini CLI, Cursor or GitHub Copilot) in this folder, and ask: `Read START HERE.md, then answer my questions from these notes.`
+- **As a folder:** open your AI in this folder (Claude Code, or Codex in the ChatGPT desktop app), and ask: `Read START HERE.md, then answer my questions from these notes.`
 - **Optional: Obsidian.** Only to read the notes yourself ("Open folder as vault"). Your AI doesn't need it.
 
-Built and tested with Claude Code. The same rules are in `CLAUDE.md` (Claude Code), `AGENTS.md` (Codex, Cursor, GitHub Copilot and other tools) and `GEMINI.md` (Gemini CLI).
+Built and tested with Claude Code. The same rules are in `CLAUDE.md` (Claude) and `AGENTS.md` (Codex).
 
 > [!tip] First time using AI on your computer?
 > Chat apps in the browser can't open a folder on your computer. Most AI companies also make a version that can. Pick the AI you use today:
 > - **ChatGPT:** use **Codex** (openai.com/codex). You sign in with your ChatGPT account.
 > - **Claude:** use **Claude Code** (claude.com/product/claude-code). You sign in with your Claude account.
-> - **Gemini:** use **Gemini CLI** (github.com/google-gemini/gemini-cli). You sign in with your Google account.
 > - **None yet:** start with **Claude Code**. It is the one we built and tested the brains with.
 >
 > Then:
 > 1. Install it. Their page shows the steps for Mac and Windows.
-> 2. Open it in this folder. That gives it access to the notes, and only to that folder.
+> 2. Open it in this folder. That lets it read the notes in this folder. The rules inside tell it to ask before doing anything else.
 > 3. Ask: `Read START HERE.md, then answer my questions from these notes.`
 
 ## What is inside
@@ -32,6 +31,6 @@ Built and tested with Claude Code. The same rules are in `CLAUDE.md` (Claude Cod
 | AI agents | 7 | Playbook - Hype check, Playbook - Agent security checklist, Playbook - Vetting an MCP server before you install it, Agent evals, Playbook - Evaluating an agent case study, Playbook - Pre-launch failure review, Playbook - Margin calculator |
 
 ## How your AI uses it
-A few rules, nothing else: look in the notes first, show the sources and dates, use the web only after and say so. Nothing to install, no memory of you, nothing runs in the background.
+A few rules, nothing else: look in the notes first, use the web only after and say so. Nothing to install, no memory of you, nothing runs in the background.
 
 Not legal or financial advice. Your own notes go in `my-notes/`.

@@ -3,23 +3,33 @@ id: playbook-evaluating-an-agent-case-study
 type: concept
 status: active
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-13
 summary: "Ten-minute checklist to rate an agent case study (independent, self-reported, vendor): who says it, what was measured, against what baseline, what went wrong; with worked ratings from cases in this vault."
 sources:
   - url: "https://metr.org/blog/2026-02-24-uplift-update/"
     date: 2026-02-24
+    title: Uplift update (Feb 2026)
+    publisher: METR
+    kind: primary
   - url: "https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have"
     date: 2025-03-24
+    title: a16z- and Benchmark-backed 11x has been claiming customers it doesn't have
+    publisher: TechCrunch
+    kind: secondary
   - url: "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
     date: 2025-07-10
-    title: "METR original study: forecast 24% faster, believed 20% faster, measured 19% slower"
+    title: Measuring the impact of early-2025 AI on experienced open-source developer productivity
+    publisher: METR
+    kind: primary
 confidence: medium
 superseded_by:
 tags: [cases, playbook, evaluation, verify-2-cases]
-fingerprint: 04a5e5fc1337
-checked: 2026-11-02
+fingerprint: 73f67b32bec6
+checked: 2026-11-13
 lifecycle: active
 trust: medium (this vault's synthesis)
+claim_type: method
+region: global
 ---
 # Playbook - Evaluating an agent case study
 
@@ -59,7 +69,7 @@ Score 7+ : use with its label. 4-6 : use as a lead and say so. 0-3 : do not cite
 - Logos on a website that customers deny: Case - 11x AI SDR- disputed customers and churn (TechCrunch, March 2025).
 - 'Handled' reported as 'resolved': Case - Salesforce cuts support headcount with Agentforce (Benioff, Sept 2025).
 - A demo whose CI fails and whose build needed manual fixes: Case - Cursor's agent-built browser (FastRender, Jan 2026).
-- Perception beating measurement: METR's developers expected 24% faster, believed afterwards they were 20% faster, and were measured 19% slower in early 2025 (the Feb 2026 update says its newer data are weak evidence).
+- Perception beating measurement: METR's developers expected 24% faster, believed afterwards they were 20% faster, and were measured 19% slower in early 2025 (16 developers, 246 issues; independent study). The Feb 2026 update calls its newer data 'very weak evidence' of a speedup.
 
 ## Steps
 1. Open the original page, not a summary. Note author, date, and who pays them.
@@ -72,9 +82,10 @@ Score 7+ : use with its label. 4-6 : use as a lead and say so. 0-3 : do not cite
 Related: Playbook - Measuring time saved by an agent · Playbook - First eval set · Case Studies
 
 ## History
+- 2026-11-13: ck-10 L1 check: METR figures (24% forecast, 20% believed, 19% slower; 16 devs, 246 issues) and TechCrunch's 11x report (ZoomInfo and Airtable denied being customers; independent press, 11x disputes parts) re-read and confirmed.
 - 2026-11-02: Verified against METR (2025 post and Feb 2026 update) and TechCrunch (11x); perception figures added, Cursor wording aligned with its case note.
 
 ## Sources
-- [https://metr.org/blog/2026-02-24-uplift-update/](https://metr.org/blog/2026-02-24-uplift-update/) · 2026-02-24
-- [https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have](https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have) · 2025-03-24
-- [METR original study: forecast 24% faster, believed 20% faster, measured 19% slower](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) · 2025-07-10
+1. [Uplift update (Feb 2026)](https://metr.org/blog/2026-02-24-uplift-update/) · METR · 2026-02-24 · primary
+2. [a16z- and Benchmark-backed 11x has been claiming customers it doesn't have](https://techcrunch.com/2025/03/24/a16z-and-benchmark-backed-11x-has-been-claiming-customers-it-doesnt-have) · TechCrunch · 2025-03-24 · secondary
+3. [Measuring the impact of early-2025 AI on experienced open-source developer productivity](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) · METR · 2025-07-10 · primary
