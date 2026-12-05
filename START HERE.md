@@ -21,6 +21,8 @@ Built and tested with Claude Code. The same rules are in `CLAUDE.md` (Claude) an
 > 3. Ask: `Read START HERE.md, then answer my questions from these notes.`
 
 ## What is inside
+The notes are in `starter-brain/skills/starter-brain/notes/`, one folder per field.
+
 | Field | Notes | Titles |
 |---|---|---|
 | Sales | 7 | Problem-led messaging (poke the bear), Pain → impact → urgency, Calibrated questions, Customer indecision (JOLT), Quantifying business value, Mutual action plan, Anchoring and first offers |

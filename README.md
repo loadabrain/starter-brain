@@ -20,8 +20,10 @@ Then ask, for example: *"Using the starter brain, how should I price a service p
 Built and tested with Claude Code. The same rules are in `CLAUDE.md` (Claude) and `AGENTS.md` (Codex). New to using AI on your computer? See `START HERE.md`.
 
 ## What's inside
-- `skills/starter-brain/notes/`: 42 notes in 6 fields. Each has a summary, dated sources and a `confidence` value.
-- `skills/starter-brain/SKILL.md`: the rules your AI follows and a list of every note.
+- `starter-brain/`: the Claude Code plugin, and nothing else.
+- `starter-brain/skills/starter-brain/notes/`: 42 notes in 6 fields. Each has a summary, dated sources and a `confidence` value.
+- `starter-brain/skills/starter-brain/SKILL.md`: the rules your AI follows and a list of every note.
+- At the root: `START HERE.md`, the rules files (`CLAUDE.md`, `AGENTS.md`) and `my-notes/`, for using the repo as a folder or an Obsidian vault.
 - No scripts, hooks, MCP servers or network calls. Nothing runs on install.
 
 ## Good to know

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.1 · 2026-12-05
+- The plugin now sits in its own folder, starter-brain/, with safe file names (each note keeps its title inside). The folder and Obsidian vault stay at the root. Notes unchanged.
+
 ## 1.1.0 · 2026-12-05
 - New words: your free second brain, ready for your AI. Claude first, then Codex. Notes refreshed from the v1 brains.
 

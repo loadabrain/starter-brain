@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "starter-brain",
-      "source": "./",
+      "source": "./starter-brain",
       "description": "Free starter brain: 42 sourced, dated notes your AI reads before it answers."
     }
   ]
